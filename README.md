@@ -15,11 +15,6 @@ Estou sempre explorando novas tecnologias, especialmente automação, inteligên
 - **Observability:** Zabbix, Grafana, Prometheus e CloudWatch.
 - **Artificial Intelligence:** aplicações práticas de IA, agentes inteligentes e automação de operações.
 
-## 📌 Projetos
-
-- [DevOps Ninja Multicloud](https://github.com/isaacgiordani/devops-ninja-multicloud-pt)
-- [Desafio Docker](https://github.com/isaacgiordani/desafio-docker)
-
 ## 📫 Onde me encontrar
 
 - [LinkedIn](https://www.linkedin.com/in/isaacgiordani/)
